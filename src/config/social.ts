@@ -12,7 +12,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/",
+    href: "https://www.linkedin.com/in/rezowan-miya-a4725135b/",
     label: "Visit my LinkedIn profile",
   },
 ];
