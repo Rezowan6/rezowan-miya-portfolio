@@ -32,12 +32,12 @@ export const contactInfo: ContactInfo[] = [
   },
   {
     label: "LinkedIn",
-    value: "linkedin.com/in/yourusername",
-    href: "https://www.linkedin.com/",
+    value: "linkedin.com/in/rezowan-miya",
+    href: "https://www.linkedin.com/in/rezowan-miya-a4725135b/",
   },
 ];
 
 export const contactSocialLinks = {
   github: "https://github.com/Rezowan6/",
-  linkedin: "https://www.linkedin.com/",
+  linkedin: "https://www.linkedin.com/in/rezowan-miya-a4725135b/",
 };
