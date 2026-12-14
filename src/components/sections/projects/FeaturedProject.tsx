@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import type { Project } from "../../../config/projects";
 import ProjectTechnologyBadge from "../../common/ProjectTechnologyBadge";
 import ProjectLinks from "./ProjectLinks";
+import { DemoCredentials } from "./DemoCredentials";
 
 interface FeaturedProjectProps {
   project: Project;
@@ -12,7 +13,7 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
   return (
     <article className="overflow-hidden rounded-3xl border border-theme-primary/20 bg-theme-card shadow-2xl shadow-theme-primary/5">
       <div className="grid lg:grid-cols-[1.05fr_0.95fr]">
-        <div className="relative p-8 min-h-[280px] overflow-hidden border-b border-theme-border bg-theme-background lg:min-h-full lg:border-b-0 lg:border-r">
+        <div className="relative p-8 min-h-70 overflow-hidden border-b border-theme-border bg-theme-background lg:min-h-full lg:border-b-0 lg:border-r">
           <img
             src={project.image}
             alt={`${project.title} project preview`}
@@ -35,15 +36,12 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-theme-primary">
             Flagship Project
           </p>
-
           <h3 className="mt-3 text-2xl font-bold tracking-tight text-theme-foreground sm:text-3xl">
             {project.title}
           </h3>
-
           <p className="mt-4 text-sm leading-7 text-theme-muted">
             {project.description}
           </p>
-
           <div className="mt-6">
             <h4 className="text-sm font-semibold text-theme-foreground">
               Key Features
@@ -65,7 +63,6 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
               ))}
             </div>
           </div>
-
           <div className="mt-7">
             <h4 className="text-sm font-semibold text-theme-foreground">
               Technologies
@@ -79,6 +76,13 @@ export default function FeaturedProject({ project }: FeaturedProjectProps) {
                 />
               ))}
             </div>
+          </div>
+
+          <div className="mt-4">
+            <h4 className="text-sm font-semibold text-theme-foreground">
+              Demo credentials
+            </h4>
+            <DemoCredentials />
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-4">
