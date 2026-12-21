@@ -40,7 +40,7 @@ export const projects: Project[] = [
       "MySQL database with Sequelize",
       "Progressive Web App support",
     ],
-    liveUrl: "https://mess-1-qbui.onrender.com",
+    liveUrl: "https://smart-mess-o0f7.onrender.com",
     githubUrl: "https://github.com/Rezowan6/Mess",
     featured: true,
   },
@@ -59,7 +59,7 @@ export const projects: Project[] = [
       "Modern UI architecture",
       "SEO friendly structure",
     ],
-    liveUrl: "https://mess-1-qbui.onrender.com",
+    liveUrl: "https://smart-mess-o0f7.onrender.com",
     githubUrl: "https://github.com/Rezowan6/Mess",
   },
 ];
