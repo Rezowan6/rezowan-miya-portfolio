@@ -4,13 +4,23 @@ import { useCopyToClipboard } from "../../../hooks/useCopyToClipboard";
 const demoUsers: { role: string; email: string; password: string }[] = [
   {
     role: "Admin",
-    email: "admin@gmail.com",
-    password: "@admin123",
+    email: "rezowan@gmail.com",
+    password: "@rezowan123",
   },
   {
     role: "Manager",
-    email: "manager@gmail.com",
-    password: "@manager123",
+    email: "maruf1@gmail.com",
+    password: "@maruf123",
+  },
+  {
+    role: "CurrentBillManager",
+    email: "tamim@gmail.com",
+    password: "@tamim123",
+  },
+  {
+    role: "Member",
+    email: "sojib@gmail.com",
+    password: "@sojib123",
   },
 ];
 
