@@ -3,7 +3,6 @@ import ComputersCanvas from "../../canvas/Computers";
 import Badge from "../../common/Badge";
 import Button from "../../common/Button";
 import SocialLinks from "../../common/SocialLinks";
-import DeveloperVisual from "./DeveloperVisual";
 
 export default function Hero() {
 	const technologys = ["React", "TypeScript", "Node.js", "Express", "MySQL"];
@@ -96,6 +95,7 @@ export default function Hero() {
 
 				{/* Developer Visual */}
 				{/* <DeveloperVisual /> */}
+				{/* Computer Visual */}
 				<ComputersCanvas />
 			</div>
 		</section>
