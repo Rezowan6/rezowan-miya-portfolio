@@ -1,4 +1,5 @@
 import { ArrowRight, Download } from "lucide-react";
+import ComputersCanvas from "../../canvas/Computers";
 import Badge from "../../common/Badge";
 import Button from "../../common/Button";
 import SocialLinks from "../../common/SocialLinks";
@@ -94,7 +95,8 @@ export default function Hero() {
 				</div>
 
 				{/* Developer Visual */}
-				<DeveloperVisual />
+				{/* <DeveloperVisual /> */}
+				<ComputersCanvas />
 			</div>
 		</section>
 	);
