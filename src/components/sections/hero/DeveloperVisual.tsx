@@ -7,7 +7,7 @@ const DeveloperVisual = () => {
 				{/* Outer glow */}
 				<div
 					aria-hidden="true"
-					className="absolute inset-0 rounded-[2rem] bg-theme-primary/10 blur-2xl"
+					className="absolute inset-0 rounded-4xl bg-theme-primary/10 blur-2xl"
 				/>
 
 				{/* Main card */}
