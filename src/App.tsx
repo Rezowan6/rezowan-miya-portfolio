@@ -18,7 +18,15 @@ function PortfolioHome() {
 			<Navbar />
 
 			<main>
-				<Hero />
+				{/* Hero Background */}
+				<div
+					className="relative bg-cover bg-center bg-no-repeat"
+					style={{
+						backgroundImage: "url('/herobg.png')",
+					}}
+				>
+					<Hero />
+				</div>
 
 				<Reveal>
 					<About />
