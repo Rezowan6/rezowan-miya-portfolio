@@ -28,7 +28,12 @@ export default function SkillCategory({ category }: SkillCategoryProps) {
 
 			<div className="mt-6 grid gap-3 sm:grid-cols-2">
 				{category.skills.map((skill) => (
-					<SkillCard key={skill.name} name={skill.name} icon={skill.icon} />
+					<SkillCard
+						key={skill.name}
+						name={skill.name}
+						icon={skill.icon}
+						color={skill.color}
+					/>
 				))}
 			</div>
 		</div>
