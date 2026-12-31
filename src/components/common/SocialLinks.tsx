@@ -1,26 +1,26 @@
-import { FaGithub, FaLinkedin, } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { socialLinks } from "../../config/social";
 
 // icon gula change korte hobe
 const iconMap = {
-  GitHub: FaGithub,
-  LinkedIn: FaLinkedin,
+	GitHub: FaGithub,
+	LinkedIn: FaLinkedin,
 };
 
 export default function SocialLinks() {
-  return (
-    <div className="flex items-center gap-3">
-      {socialLinks.map((social) => {
-        const Icon = iconMap[social.name as keyof typeof iconMap];
+	return (
+		<div className="flex items-center gap-3">
+			{socialLinks.map((social) => {
+				const Icon = iconMap[social.name as keyof typeof iconMap];
 
-        return (
-          <a
-            key={social.name}
-            href={social.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={social.label}
-            className="
+				return (
+					<a
+						key={social.name}
+						href={social.href}
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label={social.label}
+						className="
               flex
               h-10
               w-10
@@ -37,11 +37,11 @@ export default function SocialLinks() {
               hover:border-theme-primary
               hover:text-theme-primary
             "
-          >
-            <Icon size={18} />
-          </a>
-        );
-      })}
-    </div>
-  );
+					>
+						<Icon size={18} />
+					</a>
+				);
+			})}
+		</div>
+	);
 }

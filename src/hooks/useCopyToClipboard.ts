@@ -1,36 +1,36 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 export const useCopyToClipboard = (resetDelay = 1500) => {
-  const [copiedValue, setCopiedValue] = useState<string | null>(null);
-  const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+	const [copiedValue, setCopiedValue] = useState<string | null>(null);
+	const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  useEffect(() => {
-    return () => {
-      if (timeoutRef.current) clearTimeout(timeoutRef.current);
-    };
-  }, []);
+	useEffect(() => {
+		return () => {
+			if (timeoutRef.current) clearTimeout(timeoutRef.current);
+		};
+	}, []);
 
-  const copy = useCallback(
-    async (value: string | number): Promise<boolean> => {
-      try {
-        const text = String(value);
-        await navigator.clipboard.writeText(text);
+	const copy = useCallback(
+		async (value: string | number): Promise<boolean> => {
+			try {
+				const text = String(value);
+				await navigator.clipboard.writeText(text);
 
-        setCopiedValue(text);
+				setCopiedValue(text);
 
-        if (timeoutRef.current) clearTimeout(timeoutRef.current);
+				if (timeoutRef.current) clearTimeout(timeoutRef.current);
 
-        timeoutRef.current = setTimeout(() => {
-          setCopiedValue(null);
-        }, resetDelay);
+				timeoutRef.current = setTimeout(() => {
+					setCopiedValue(null);
+				}, resetDelay);
 
-        return true;
-      } catch {
-        return false;
-      }
-    },
-    [resetDelay],
-  );
+				return true;
+			} catch {
+				return false;
+			}
+		},
+		[resetDelay],
+	);
 
-  return { copiedValue, copy };
+	return { copiedValue, copy };
 };

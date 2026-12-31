@@ -5,38 +5,33 @@
    ========================================================= */
 
 :root {
-  font-family:
-    Inter,
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    sans-serif;
+	font-family:
+		Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
 
-  /* Default Theme */
-  color-scheme: dark;
+	/* Default Theme */
+	color-scheme: dark;
 
-  --color-background: #020617;
-  --color-foreground: #f8fafc;
+	--color-background: #020617;
+	--color-foreground: #f8fafc;
 
-  --color-primary: #38bdf8;
-  --color-primary-hover: #0ea5e9;
+	--color-primary: #38bdf8;
+	--color-primary-hover: #0ea5e9;
 
-  --color-secondary: #22d3ee;
-  --color-accent: #60a5fa;
+	--color-secondary: #22d3ee;
+	--color-accent: #60a5fa;
 
-  --color-card: #0f172a;
-  --color-card-hover: #172033;
+	--color-card: #0f172a;
+	--color-card-hover: #172033;
 
-  --color-border: #1e293b;
+	--color-border: #1e293b;
 
-  --color-muted: #94a3b8;
-  --color-muted-foreground: #64748b;
+	--color-muted: #94a3b8;
+	--color-muted-foreground: #64748b;
 
-  --color-button-text: #ffffff;
+	--color-button-text: #ffffff;
 }
 
 /* =========================================================
@@ -44,26 +39,26 @@
    ========================================================= */
 
 html.dark {
-  color-scheme: dark;
+	color-scheme: dark;
 
-  --color-background: #020617;
-  --color-foreground: #f8fafc;
+	--color-background: #020617;
+	--color-foreground: #f8fafc;
 
-  --color-primary: #38bdf8;
-  --color-primary-hover: #0ea5e9;
+	--color-primary: #38bdf8;
+	--color-primary-hover: #0ea5e9;
 
-  --color-secondary: #22d3ee;
-  --color-accent: #60a5fa;
+	--color-secondary: #22d3ee;
+	--color-accent: #60a5fa;
 
-  --color-card: #0f172a;
-  --color-card-hover: #172033;
+	--color-card: #0f172a;
+	--color-card-hover: #172033;
 
-  --color-border: #1e293b;
+	--color-border: #1e293b;
 
-  --color-muted: #94a3b8;
-  --color-muted-foreground: #64748b;
+	--color-muted: #94a3b8;
+	--color-muted-foreground: #64748b;
 
-  --color-button-text: #ffffff;
+	--color-button-text: #ffffff;
 }
 
 /* =========================================================
@@ -71,26 +66,26 @@ html.dark {
    ========================================================= */
 
 html.light {
-  color-scheme: light;
+	color-scheme: light;
 
-  --color-background: #f8fafc;
-  --color-foreground: #0f172a;
+	--color-background: #f8fafc;
+	--color-foreground: #0f172a;
 
-  --color-primary: #0284c7;
-  --color-primary-hover: #0369a1;
+	--color-primary: #0284c7;
+	--color-primary-hover: #0369a1;
 
-  --color-secondary: #0891b2;
-  --color-accent: #2563eb;
+	--color-secondary: #0891b2;
+	--color-accent: #2563eb;
 
-  --color-card: #ffffff;
-  --color-card-hover: #f1f5f9;
+	--color-card: #ffffff;
+	--color-card-hover: #f1f5f9;
 
-  --color-border: #e2e8f0;
+	--color-border: #e2e8f0;
 
-  --color-muted: #64748b;
-  --color-muted-foreground: #94a3b8;
+	--color-muted: #64748b;
+	--color-muted-foreground: #94a3b8;
 
-  --color-button-text: #ffffff;
+	--color-button-text: #ffffff;
 }
 
 /* =========================================================
@@ -98,24 +93,24 @@ html.light {
    ========================================================= */
 
 @theme {
-  --color-theme-background: var(--color-background);
-  --color-theme-foreground: var(--color-foreground);
+	--color-theme-background: var(--color-background);
+	--color-theme-foreground: var(--color-foreground);
 
-  --color-theme-primary: var(--color-primary);
-  --color-theme-primary-hover: var(--color-primary-hover);
+	--color-theme-primary: var(--color-primary);
+	--color-theme-primary-hover: var(--color-primary-hover);
 
-  --color-theme-secondary: var(--color-secondary);
-  --color-theme-accent: var(--color-accent);
+	--color-theme-secondary: var(--color-secondary);
+	--color-theme-accent: var(--color-accent);
 
-  --color-theme-card: var(--color-card);
-  --color-theme-card-hover: var(--color-card-hover);
+	--color-theme-card: var(--color-card);
+	--color-theme-card-hover: var(--color-card-hover);
 
-  --color-theme-border: var(--color-border);
+	--color-theme-border: var(--color-border);
 
-  --color-theme-muted: var(--color-muted);
-  --color-theme-muted-foreground: var(--color-muted-foreground);
+	--color-theme-muted: var(--color-muted);
+	--color-theme-muted-foreground: var(--color-muted-foreground);
 
-  --color-theme-button-text: var(--color-button-text);
+	--color-theme-button-text: var(--color-button-text);
 }
 
 /* =========================================================
@@ -123,33 +118,33 @@ html.light {
    ========================================================= */
 
 * {
-  box-sizing: border-box;
+	box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+	scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
-  min-width: 320px;
-  min-height: 100vh;
+	margin: 0;
+	min-width: 320px;
+	min-height: 100vh;
 
-  background-color: var(--color-background);
-  color: var(--color-foreground);
+	background-color: var(--color-background);
+	color: var(--color-foreground);
 
-  transition:
-    background-color 200ms ease,
-    color 200ms ease;
+	transition:
+		background-color 200ms ease,
+		color 200ms ease;
 }
 
 button,
 a {
-  -webkit-tap-highlight-color: transparent;
+	-webkit-tap-highlight-color: transparent;
 }
 
 button {
-  cursor: pointer;
+	cursor: pointer;
 }
 
 /* ========================================
@@ -157,60 +152,60 @@ button {
 ======================================== */
 
 @keyframes reveal-up {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
+	from {
+		opacity: 0;
+		transform: translateY(18px);
+	}
 
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 
 @keyframes hero-fade-up {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
+	from {
+		opacity: 0;
+		transform: translateY(24px);
+	}
 
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 
 @keyframes mobile-menu-in {
-  from {
-    opacity: 0;
-    transform: translateY(-8px);
-  }
+	from {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
 
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
 }
 
 .animate-reveal-up {
-  animation-name: reveal-up;
-  animation-duration: 600ms;
-  animation-timing-function: ease-out;
-  animation-fill-mode: both;
+	animation-name: reveal-up;
+	animation-duration: 600ms;
+	animation-timing-function: ease-out;
+	animation-fill-mode: both;
 }
 
 .animate-hero-fade-up {
-  animation-name: hero-fade-up;
-  animation-duration: 700ms;
-  animation-timing-function: ease-out;
-  animation-fill-mode: both;
+	animation-name: hero-fade-up;
+	animation-duration: 700ms;
+	animation-timing-function: ease-out;
+	animation-fill-mode: both;
 }
 
 .animate-mobile-menu-in {
-  animation-name: mobile-menu-in;
-  animation-duration: 220ms;
-  animation-timing-function: ease-out;
-  animation-fill-mode: both;
+	animation-name: mobile-menu-in;
+	animation-duration: 220ms;
+	animation-timing-function: ease-out;
+	animation-fill-mode: both;
 }
 
 /* ========================================
@@ -218,16 +213,16 @@ button {
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+	html {
+		scroll-behavior: auto;
+	}
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
 }

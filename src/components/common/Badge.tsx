@@ -1,11 +1,11 @@
 interface BadgeProps {
-  children: React.ReactNode;
+	children: React.ReactNode;
 }
 
 export default function Badge({ children }: BadgeProps) {
-  return (
-    <span
-      className="
+	return (
+		<span
+			className="
         rounded-full
         border
         border-theme-border
@@ -16,8 +16,8 @@ export default function Badge({ children }: BadgeProps) {
         font-medium
         text-theme-muted
       "
-    >
-      {children}
-    </span>
-  );
+		>
+			{children}
+		</span>
+	);
 }

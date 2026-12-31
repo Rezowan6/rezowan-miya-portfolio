@@ -10,43 +10,43 @@ import Services from "./components/sections/services/Services";
 import Skills from "./components/sections/skill/Skills";
 
 function App() {
-  return (
-    <div className="min-h-screen w-full overflow-x-hidden bg-theme-background text-theme-foreground">
-      <Navbar />
+	return (
+		<div className="min-h-screen w-full overflow-x-hidden bg-theme-background text-theme-foreground">
+			<Navbar />
 
-      <main>
-        <Hero />
+			<main>
+				<Hero />
 
-        <Reveal>
-          <About />
-        </Reveal>
+				<Reveal>
+					<About />
+				</Reveal>
 
-        <Reveal>
-          <Skills />
-        </Reveal>
+				<Reveal>
+					<Skills />
+				</Reveal>
 
-        <Reveal>
-          <Projects />
-        </Reveal>
+				<Reveal>
+					<Projects />
+				</Reveal>
 
-        <Reveal>
-          <Experience />
-        </Reveal>
+				<Reveal>
+					<Experience />
+				</Reveal>
 
-        <Reveal>
-          <Services />
-        </Reveal>
+				<Reveal>
+					<Services />
+				</Reveal>
 
-        <Reveal>
-          <Certificates />
-        </Reveal>
+				<Reveal>
+					<Certificates />
+				</Reveal>
 
-        <Reveal>
-          <Contact />
-        </Reveal>
-      </main>
-    </div>
-  );
+				<Reveal>
+					<Contact />
+				</Reveal>
+			</main>
+		</div>
+	);
 }
 
 export default App;
